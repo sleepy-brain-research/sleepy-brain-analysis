@@ -1,0 +1,27 @@
+/private_inputs/
+/outputs/
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.nii
+*.nii.gz
+*.gii
+*.mif
+*.parquet
+*.pkl
+*.rds
+*.RData
+*.zip
+*.pdf
+*.png
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+
+# The only bundled data: aggregate model estimates for Figure 4.
+!/data/figure4_network_pair_model_sensitivity.csv

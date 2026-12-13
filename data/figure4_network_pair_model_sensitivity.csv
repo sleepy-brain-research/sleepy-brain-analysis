@@ -1,0 +1,141 @@
+pair_order,network_pair,network_a,network_b,model_order,model,n,beta,ci_low,ci_high,se,p_value,q_value,source_table
+1,Dorsal Attention – Dorsal Attention,Dorsal Attention,Dorsal Attention,1,Core,69,0.105,0.02,0.191,,0.0165,0.082,Supplementary Table S8
+2,Somatomotor – Dorsal Attention,Somatomotor,Dorsal Attention,1,Core,69,0.104,0.023,0.185,,0.0128,0.082,Supplementary Table S8
+3,Somatomotor – Somatomotor,Somatomotor,Somatomotor,1,Core,69,0.104,0.025,0.182,,0.0103,0.082,Supplementary Table S8
+4,Dorsal Attention – Default,Dorsal Attention,Default,1,Core,69,0.1,0.021,0.18,,0.0144,0.082,Supplementary Table S8
+5,Dorsal Attention – Salience/Ventral Attention,Dorsal Attention,Salience/Ventral Attention,1,Core,69,0.099,0.014,0.184,,0.0235,0.0822,Supplementary Table S8
+6,Visual – Dorsal Attention,Visual,Dorsal Attention,1,Core,69,0.098,0.023,0.172,,0.011,0.082,Supplementary Table S8
+7,Visual – Somatomotor,Visual,Somatomotor,1,Core,69,0.083,0.014,0.151,,0.0183,0.082,Supplementary Table S8
+8,Somatomotor – Default,Somatomotor,Default,1,Core,69,0.082,0.008,0.155,,0.0302,0.0846,Supplementary Table S8
+9,Somatomotor – Salience/Ventral Attention,Somatomotor,Salience/Ventral Attention,1,Core,69,0.081,0.001,0.161,,0.0486,0.101,Supplementary Table S8
+10,Dorsal Attention – Control,Dorsal Attention,Control,1,Core,69,0.078,0.012,0.144,,0.0205,0.082,Supplementary Table S8
+11,Salience/Ventral Attention – Salience/Ventral Attention,Salience/Ventral Attention,Salience/Ventral Attention,1,Core,69,0.076,-0.006,0.158,,0.0675,0.101,Supplementary Table S8
+12,Salience/Ventral Attention – Default,Salience/Ventral Attention,Default,1,Core,69,0.073,-0.005,0.15,,0.0649,0.101,Supplementary Table S8
+13,Visual – Salience/Ventral Attention,Visual,Salience/Ventral Attention,1,Core,69,0.07,-0.001,0.141,,0.0545,0.101,Supplementary Table S8
+14,Visual – Visual,Visual,Visual,1,Core,69,0.067,0.007,0.126,,0.0285,0.0846,Supplementary Table S8
+15,Somatomotor – Control,Somatomotor,Control,1,Core,69,0.066,0.004,0.129,,0.0377,0.0959,Supplementary Table S8
+16,Salience/Ventral Attention – Control,Salience/Ventral Attention,Control,1,Core,69,0.065,0.003,0.127,,0.0414,0.0966,Supplementary Table S8
+17,Dorsal Attention – Limbic,Dorsal Attention,Limbic,1,Core,69,0.06,-0.012,0.132,,0.0984,0.138,Supplementary Table S8
+18,Visual – Default,Visual,Default,1,Core,69,0.055,-0.004,0.114,,0.0686,0.101,Supplementary Table S8
+19,Somatomotor – Limbic,Somatomotor,Limbic,1,Core,69,0.054,-0.015,0.123,,0.122,0.148,Supplementary Table S8
+20,Visual – Control,Visual,Control,1,Core,69,0.054,-0.002,0.11,,0.0593,0.101,Supplementary Table S8
+21,Visual – Limbic,Visual,Limbic,1,Core,69,0.05,-0.012,0.113,,0.114,0.148,Supplementary Table S8
+22,Control – Control,Control,Control,1,Core,69,0.049,-0.003,0.102,,0.0666,0.101,Supplementary Table S8
+23,Limbic – Default,Limbic,Default,1,Core,69,0.048,-0.025,0.121,,0.193,0.208,Supplementary Table S8
+24,Control – Default,Control,Default,1,Core,69,0.047,-0.012,0.106,,0.116,0.148,Supplementary Table S8
+25,Default – Default,Default,Default,1,Core,69,0.045,-0.02,0.11,,0.172,0.2,Supplementary Table S8
+26,Salience/Ventral Attention – Limbic,Salience/Ventral Attention,Limbic,1,Core,69,0.043,-0.024,0.109,,0.208,0.216,Supplementary Table S8
+27,Limbic – Control,Limbic,Control,1,Core,69,0.039,-0.019,0.096,,0.183,0.205,Supplementary Table S8
+28,Limbic – Limbic,Limbic,Limbic,1,Core,69,0.03,-0.042,0.101,,0.41,0.41,Supplementary Table S8
+1,Dorsal Attention – Dorsal Attention,Dorsal Attention,Dorsal Attention,2,Baseline-adjusted,69,0.129,0.043,0.216,0.043,0.0039,0.0164,Supplementary Table S9
+2,Somatomotor – Dorsal Attention,Somatomotor,Dorsal Attention,2,Baseline-adjusted,69,0.136,0.057,0.216,0.04,0.001,0.0146,Supplementary Table S9
+3,Somatomotor – Somatomotor,Somatomotor,Somatomotor,2,Baseline-adjusted,69,0.128,0.057,0.199,0.036,0.00063,0.0146,Supplementary Table S9
+4,Dorsal Attention – Default,Dorsal Attention,Default,2,Baseline-adjusted,69,0.097,0.028,0.167,0.035,0.0068,0.0189,Supplementary Table S9
+5,Dorsal Attention – Salience/Ventral Attention,Dorsal Attention,Salience/Ventral Attention,2,Baseline-adjusted,69,0.098,0.023,0.173,0.038,0.0116,0.0232,Supplementary Table S9
+6,Visual – Dorsal Attention,Visual,Dorsal Attention,2,Baseline-adjusted,69,0.102,0.037,0.168,0.033,0.0027,0.0155,Supplementary Table S9
+7,Visual – Somatomotor,Visual,Somatomotor,2,Baseline-adjusted,69,0.093,0.034,0.152,0.029,0.0025,0.0155,Supplementary Table S9
+8,Somatomotor – Default,Somatomotor,Default,2,Baseline-adjusted,69,0.083,0.022,0.143,0.03,0.0087,0.0221,Supplementary Table S9
+9,Somatomotor – Salience/Ventral Attention,Somatomotor,Salience/Ventral Attention,2,Baseline-adjusted,69,0.092,0.022,0.162,0.035,0.0106,0.0229,Supplementary Table S9
+10,Dorsal Attention – Control,Dorsal Attention,Control,2,Baseline-adjusted,69,0.084,0.025,0.144,0.03,0.0061,0.0189,Supplementary Table S9
+11,Salience/Ventral Attention – Salience/Ventral Attention,Salience/Ventral Attention,Salience/Ventral Attention,2,Baseline-adjusted,69,0.069,-0.001,0.139,0.035,0.0529,0.0701,Supplementary Table S9
+12,Salience/Ventral Attention – Default,Salience/Ventral Attention,Default,2,Baseline-adjusted,69,0.063,-0.003,0.129,0.033,0.0615,0.0749,Supplementary Table S9
+13,Visual – Salience/Ventral Attention,Visual,Salience/Ventral Attention,2,Baseline-adjusted,69,0.069,0.007,0.131,0.031,0.0299,0.0465,Supplementary Table S9
+14,Visual – Visual,Visual,Visual,2,Baseline-adjusted,69,0.081,0.027,0.135,0.027,0.0041,0.0164,Supplementary Table S9
+15,Somatomotor – Control,Somatomotor,Control,2,Baseline-adjusted,69,0.082,0.029,0.135,0.026,0.0028,0.0155,Supplementary Table S9
+16,Salience/Ventral Attention – Control,Salience/Ventral Attention,Control,2,Baseline-adjusted,69,0.064,0.009,0.12,0.028,0.0232,0.0406,Supplementary Table S9
+17,Dorsal Attention – Limbic,Dorsal Attention,Limbic,2,Baseline-adjusted,69,0.073,0.008,0.139,0.033,0.0275,0.0454,Supplementary Table S9
+18,Visual – Default,Visual,Default,2,Baseline-adjusted,69,0.065,0.012,0.117,0.026,0.016,0.0298,Supplementary Table S9
+19,Somatomotor – Limbic,Somatomotor,Limbic,2,Baseline-adjusted,69,0.065,0.004,0.126,0.031,0.0369,0.0516,Supplementary Table S9
+20,Visual – Control,Visual,Control,2,Baseline-adjusted,69,0.069,0.02,0.118,0.024,0.0062,0.0189,Supplementary Table S9
+21,Visual – Limbic,Visual,Limbic,2,Baseline-adjusted,69,0.048,-0.006,0.102,0.027,0.0805,0.0902,Supplementary Table S9
+22,Control – Control,Control,Control,2,Baseline-adjusted,69,0.062,0.016,0.109,0.023,0.0097,0.0227,Supplementary Table S9
+23,Limbic – Default,Limbic,Default,2,Baseline-adjusted,69,0.037,-0.027,0.1,0.032,0.255,0.255,Supplementary Table S9
+24,Control – Default,Control,Default,2,Baseline-adjusted,69,0.056,0.004,0.108,0.026,0.0342,0.0505,Supplementary Table S9
+25,Default – Default,Default,Default,2,Baseline-adjusted,69,0.05,-0.008,0.107,0.029,0.0876,0.0943,Supplementary Table S9
+26,Salience/Ventral Attention – Limbic,Salience/Ventral Attention,Limbic,2,Baseline-adjusted,69,0.052,-0.006,0.11,0.029,0.0777,0.0902,Supplementary Table S9
+27,Limbic – Control,Limbic,Control,2,Baseline-adjusted,69,0.049,-0.001,0.1,0.025,0.0551,0.0701,Supplementary Table S9
+28,Limbic – Limbic,Limbic,Limbic,2,Baseline-adjusted,69,0.051,-0.026,0.127,0.038,0.191,0.198,Supplementary Table S9
+1,Dorsal Attention – Dorsal Attention,Dorsal Attention,Dorsal Attention,3,Motion,68,0.094,0.007,0.182,0.044,0.0353,0.147,Supplementary Table S9
+2,Somatomotor – Dorsal Attention,Somatomotor,Dorsal Attention,3,Motion,68,0.091,0.007,0.174,0.042,0.0348,0.147,Supplementary Table S9
+3,Somatomotor – Somatomotor,Somatomotor,Somatomotor,3,Motion,68,0.094,0.013,0.174,0.04,0.0231,0.147,Supplementary Table S9
+4,Dorsal Attention – Default,Dorsal Attention,Default,3,Motion,68,0.091,0.009,0.173,0.041,0.0307,0.147,Supplementary Table S9
+5,Dorsal Attention – Salience/Ventral Attention,Dorsal Attention,Salience/Ventral Attention,3,Motion,68,0.091,0.003,0.179,0.044,0.0419,0.147,Supplementary Table S9
+6,Visual – Dorsal Attention,Visual,Dorsal Attention,3,Motion,68,0.086,0.01,0.163,0.038,0.0279,0.147,Supplementary Table S9
+7,Visual – Somatomotor,Visual,Somatomotor,3,Motion,68,0.073,0.004,0.142,0.035,0.0395,0.147,Supplementary Table S9
+8,Somatomotor – Default,Somatomotor,Default,3,Motion,68,0.074,-0.001,0.15,0.038,0.0545,0.17,Supplementary Table S9
+9,Somatomotor – Salience/Ventral Attention,Somatomotor,Salience/Ventral Attention,3,Motion,68,0.071,-0.012,0.154,0.041,0.0907,0.183,Supplementary Table S9
+10,Dorsal Attention – Control,Dorsal Attention,Control,3,Motion,68,0.071,0.004,0.137,0.033,0.0379,0.147,Supplementary Table S9
+11,Salience/Ventral Attention – Salience/Ventral Attention,Salience/Ventral Attention,Salience/Ventral Attention,3,Motion,68,0.072,-0.013,0.157,0.042,0.0945,0.183,Supplementary Table S9
+12,Salience/Ventral Attention – Default,Salience/Ventral Attention,Default,3,Motion,68,0.066,-0.014,0.147,0.04,0.102,0.183,Supplementary Table S9
+13,Visual – Salience/Ventral Attention,Visual,Salience/Ventral Attention,3,Motion,68,0.06,-0.013,0.132,0.036,0.105,0.183,Supplementary Table S9
+14,Visual – Visual,Visual,Visual,3,Motion,68,0.056,-0.005,0.117,0.031,0.0704,0.177,Supplementary Table S9
+15,Somatomotor – Control,Somatomotor,Control,3,Motion,68,0.058,-0.006,0.122,0.032,0.0757,0.177,Supplementary Table S9
+16,Salience/Ventral Attention – Control,Salience/Ventral Attention,Control,3,Motion,68,0.06,-0.003,0.122,0.031,0.0624,0.175,Supplementary Table S9
+17,Dorsal Attention – Limbic,Dorsal Attention,Limbic,3,Motion,68,0.049,-0.026,0.123,0.037,0.195,0.268,Supplementary Table S9
+18,Visual – Default,Visual,Default,3,Motion,68,0.045,-0.017,0.107,0.031,0.15,0.221,Supplementary Table S9
+19,Somatomotor – Limbic,Somatomotor,Limbic,3,Motion,68,0.04,-0.029,0.11,0.035,0.252,0.306,Supplementary Table S9
+20,Visual – Control,Visual,Control,3,Motion,68,0.045,-0.013,0.104,0.029,0.126,0.197,Supplementary Table S9
+21,Visual – Limbic,Visual,Limbic,3,Motion,68,0.037,-0.026,0.1,0.032,0.249,0.306,Supplementary Table S9
+22,Control – Control,Control,Control,3,Motion,68,0.043,-0.011,0.097,0.027,0.116,0.191,Supplementary Table S9
+23,Limbic – Default,Limbic,Default,3,Motion,68,0.035,-0.035,0.106,0.035,0.317,0.355,Supplementary Table S9
+24,Control – Default,Control,Default,3,Motion,68,0.039,-0.022,0.1,0.03,0.201,0.268,Supplementary Table S9
+25,Default – Default,Default,Default,3,Motion,68,0.036,-0.031,0.103,0.034,0.282,0.33,Supplementary Table S9
+26,Salience/Ventral Attention – Limbic,Salience/Ventral Attention,Limbic,3,Motion,68,0.033,-0.036,0.101,0.034,0.345,0.359,Supplementary Table S9
+27,Limbic – Control,Limbic,Control,3,Motion,68,0.027,-0.03,0.085,0.029,0.346,0.359,Supplementary Table S9
+28,Limbic – Limbic,Limbic,Limbic,3,Motion,68,0.012,-0.057,0.08,0.034,0.737,0.737,Supplementary Table S9
+1,Dorsal Attention – Dorsal Attention,Dorsal Attention,Dorsal Attention,4,GSV,69,0.076,0.006,0.147,0.035,0.0335,0.224,Supplementary Table S9
+2,Somatomotor – Dorsal Attention,Somatomotor,Dorsal Attention,4,GSV,69,0.08,0.01,0.15,0.035,0.0259,0.224,Supplementary Table S9
+3,Somatomotor – Somatomotor,Somatomotor,Somatomotor,4,GSV,69,0.078,0.011,0.144,0.033,0.0224,0.224,Supplementary Table S9
+4,Dorsal Attention – Default,Dorsal Attention,Default,4,GSV,69,0.065,0.002,0.128,0.032,0.0428,0.224,Supplementary Table S9
+5,Dorsal Attention – Salience/Ventral Attention,Dorsal Attention,Salience/Ventral Attention,4,GSV,69,0.066,-0.002,0.133,0.034,0.0559,0.224,Supplementary Table S9
+6,Visual – Dorsal Attention,Visual,Dorsal Attention,4,GSV,69,0.07,0.006,0.135,0.032,0.0329,0.224,Supplementary Table S9
+7,Visual – Somatomotor,Visual,Somatomotor,4,GSV,69,0.057,-0.001,0.115,0.029,0.0551,0.224,Supplementary Table S9
+8,Somatomotor – Default,Somatomotor,Default,4,GSV,69,0.05,-0.01,0.109,0.03,0.0984,0.276,Supplementary Table S9
+9,Somatomotor – Salience/Ventral Attention,Somatomotor,Salience/Ventral Attention,4,GSV,69,0.053,-0.014,0.12,0.034,0.119,0.282,Supplementary Table S9
+10,Dorsal Attention – Control,Dorsal Attention,Control,4,GSV,69,0.049,-0.004,0.102,0.026,0.0673,0.236,Supplementary Table S9
+11,Salience/Ventral Attention – Salience/Ventral Attention,Salience/Ventral Attention,Salience/Ventral Attention,4,GSV,69,0.046,-0.019,0.11,0.032,0.165,0.308,Supplementary Table S9
+12,Salience/Ventral Attention – Default,Salience/Ventral Attention,Default,4,GSV,69,0.039,-0.021,0.099,0.03,0.203,0.334,Supplementary Table S9
+13,Visual – Salience/Ventral Attention,Visual,Salience/Ventral Attention,4,GSV,69,0.043,-0.018,0.105,0.031,0.164,0.308,Supplementary Table S9
+14,Visual – Visual,Visual,Visual,4,GSV,69,0.045,-0.006,0.097,0.026,0.0853,0.265,Supplementary Table S9
+15,Somatomotor – Control,Somatomotor,Control,4,GSV,69,0.043,-0.012,0.097,0.027,0.124,0.282,Supplementary Table S9
+16,Salience/Ventral Attention – Control,Salience/Ventral Attention,Control,4,GSV,69,0.038,-0.012,0.088,0.025,0.131,0.282,Supplementary Table S9
+17,Dorsal Attention – Limbic,Dorsal Attention,Limbic,4,GSV,69,0.033,-0.027,0.092,0.03,0.278,0.39,Supplementary Table S9
+18,Visual – Default,Visual,Default,4,GSV,69,0.032,-0.02,0.084,0.026,0.221,0.344,Supplementary Table S9
+19,Somatomotor – Limbic,Somatomotor,Limbic,4,GSV,69,0.028,-0.029,0.085,0.029,0.337,0.428,Supplementary Table S9
+20,Visual – Control,Visual,Control,4,GSV,69,0.034,-0.017,0.085,0.026,0.189,0.332,Supplementary Table S9
+21,Visual – Limbic,Visual,Limbic,4,GSV,69,0.025,-0.026,0.077,0.026,0.33,0.428,Supplementary Table S9
+22,Control – Control,Control,Control,4,GSV,69,0.026,-0.019,0.072,0.023,0.248,0.365,Supplementary Table S9
+23,Limbic – Default,Limbic,Default,4,GSV,69,0.011,-0.041,0.062,0.026,0.677,0.702,Supplementary Table S9
+24,Control – Default,Control,Default,4,GSV,69,0.022,-0.029,0.072,0.025,0.393,0.479,Supplementary Table S9
+25,Default – Default,Default,Default,4,GSV,69,0.016,-0.037,0.069,0.026,0.55,0.616,Supplementary Table S9
+26,Salience/Ventral Attention – Limbic,Salience/Ventral Attention,Limbic,4,GSV,69,0.017,-0.038,0.071,0.027,0.545,0.616,Supplementary Table S9
+27,Limbic – Control,Limbic,Control,4,GSV,69,0.013,-0.034,0.059,0.023,0.587,0.632,Supplementary Table S9
+28,Limbic – Limbic,Limbic,Limbic,4,GSV,69,-0.002,-0.057,0.053,0.028,0.943,0.943,Supplementary Table S9
+1,Dorsal Attention – Dorsal Attention,Dorsal Attention,Dorsal Attention,5,Motion + GSV,68,0.051,-0.016,0.118,0.034,0.135,0.851,Supplementary Table S9
+2,Somatomotor – Dorsal Attention,Somatomotor,Dorsal Attention,5,Motion + GSV,68,0.051,-0.016,0.117,0.033,0.133,0.851,Supplementary Table S9
+3,Somatomotor – Somatomotor,Somatomotor,Somatomotor,5,Motion + GSV,68,0.057,-0.01,0.124,0.034,0.0948,0.851,Supplementary Table S9
+4,Dorsal Attention – Default,Dorsal Attention,Default,5,Motion + GSV,68,0.037,-0.027,0.101,0.032,0.255,0.851,Supplementary Table S9
+5,Dorsal Attention – Salience/Ventral Attention,Dorsal Attention,Salience/Ventral Attention,5,Motion + GSV,68,0.044,-0.024,0.111,0.034,0.2,0.851,Supplementary Table S9
+6,Visual – Dorsal Attention,Visual,Dorsal Attention,5,Motion + GSV,68,0.041,-0.023,0.106,0.032,0.206,0.851,Supplementary Table S9
+7,Visual – Somatomotor,Visual,Somatomotor,5,Motion + GSV,68,0.035,-0.025,0.095,0.03,0.243,0.851,Supplementary Table S9
+8,Somatomotor – Default,Somatomotor,Default,5,Motion + GSV,68,0.029,-0.032,0.09,0.031,0.349,0.851,Supplementary Table S9
+9,Somatomotor – Salience/Ventral Attention,Somatomotor,Salience/Ventral Attention,5,Motion + GSV,68,0.031,-0.036,0.098,0.034,0.359,0.851,Supplementary Table S9
+10,Dorsal Attention – Control,Dorsal Attention,Control,5,Motion + GSV,68,0.026,-0.025,0.077,0.026,0.316,0.851,Supplementary Table S9
+11,Salience/Ventral Attention – Salience/Ventral Attention,Salience/Ventral Attention,Salience/Ventral Attention,5,Motion + GSV,68,0.028,-0.04,0.095,0.034,0.415,0.851,Supplementary Table S9
+12,Salience/Ventral Attention – Default,Salience/Ventral Attention,Default,5,Motion + GSV,68,0.015,-0.048,0.078,0.032,0.633,0.93,Supplementary Table S9
+13,Visual – Salience/Ventral Attention,Visual,Salience/Ventral Attention,5,Motion + GSV,68,0.02,-0.042,0.083,0.031,0.521,0.912,Supplementary Table S9
+14,Visual – Visual,Visual,Visual,5,Motion + GSV,68,0.021,-0.033,0.074,0.027,0.443,0.851,Supplementary Table S9
+15,Somatomotor – Control,Somatomotor,Control,5,Motion + GSV,68,0.02,-0.033,0.074,0.027,0.447,0.851,Supplementary Table S9
+16,Salience/Ventral Attention – Control,Salience/Ventral Attention,Control,5,Motion + GSV,68,0.018,-0.03,0.067,0.024,0.456,0.851,Supplementary Table S9
+17,Dorsal Attention – Limbic,Dorsal Attention,Limbic,5,Motion + GSV,68,0.006,-0.053,0.065,0.029,0.83,0.93,Supplementary Table S9
+18,Visual – Default,Visual,Default,5,Motion + GSV,68,0.007,-0.044,0.057,0.025,0.793,0.93,Supplementary Table S9
+19,Somatomotor – Limbic,Somatomotor,Limbic,5,Motion + GSV,68,0.003,-0.053,0.058,0.028,0.927,0.96,Supplementary Table S9
+20,Visual – Control,Visual,Control,5,Motion + GSV,68,0.01,-0.038,0.059,0.024,0.671,0.93,Supplementary Table S9
+21,Visual – Limbic,Visual,Limbic,5,Motion + GSV,68,0.002,-0.05,0.053,0.026,0.95,0.96,Supplementary Table S9
+22,Control – Control,Control,Control,5,Motion + GSV,68,0.008,-0.036,0.052,0.022,0.732,0.93,Supplementary Table S9
+23,Limbic – Default,Limbic,Default,5,Motion + GSV,68,-0.009,-0.062,0.045,0.027,0.749,0.93,Supplementary Table S9
+24,Control – Default,Control,Default,5,Motion + GSV,68,-0.001,-0.051,0.048,0.025,0.96,0.96,Supplementary Table S9
+25,Default – Default,Default,Default,5,Motion + GSV,68,-0.008,-0.061,0.045,0.026,0.768,0.93,Supplementary Table S9
+26,Salience/Ventral Attention – Limbic,Salience/Ventral Attention,Limbic,5,Motion + GSV,68,-0.007,-0.062,0.048,0.028,0.81,0.93,Supplementary Table S9
+27,Limbic – Control,Limbic,Control,5,Motion + GSV,68,-0.008,-0.053,0.037,0.022,0.726,0.93,Supplementary Table S9
+28,Limbic – Limbic,Limbic,Limbic,5,Motion + GSV,68,-0.026,-0.08,0.029,0.027,0.348,0.851,Supplementary Table S9
